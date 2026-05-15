@@ -35,6 +35,7 @@ public:
 
 	uint32_t numClusters_;
 
+ Hdbscan() {};
 
 
 	Hdbscan(string readFileName) {
